@@ -2,8 +2,19 @@
   "format": 1,
   "channel": "testing",
   "repository": "jchhk/zbook-os-updates",
-  "updated": "2026-12-04T15:30:16Z",
+  "updated": "2026-12-05T08:13:39Z",
   "releases": [
+    {
+      "version": "0.5.48",
+      "tag": "0.5.48",
+      "url": "https://github.com/jchhk/zbook-os-updates/releases/download/0.5.48/zbook-os-0.5.48.raucb",
+      "asset": "zbook-os-0.5.48.raucb",
+      "size": 1395547502,
+      "sha256": "103ece92de4ab59ac7a42bfb8537335fedb125ef69f52007c256b764a46f24c4",
+      "date": "2026-12-05T08:13:39Z",
+      "min_version": null,
+      "notes": "ZBook OS 0.5.48, channel `testing`: built and tested by CI (build, bundle checks, QEMU tests), not yet confirmed on a laptop.\n\nSource commit `e5e836a3b381`. Encrypted RAUC bundle: only enrolled devices can install it.\n\n```\nrauc install https://github.com/jchhk/zbook-os-updates/releases/download/0.5.48/zbook-os-0.5.48.raucb\n```\n\nsha256 `103ece92de4ab59ac7a42bfb8537335fedb125ef69f52007c256b764a46f24c4`\n"
+    },
     {
       "version": "0.5.47",
       "tag": "0.5.47",
@@ -25,17 +36,6 @@
       "date": "2026-12-04T10:14:51Z",
       "min_version": null,
       "notes": "ZBook OS 0.5.46, channel `testing`: built and tested by CI (build, bundle checks, QEMU tests), not yet confirmed on a laptop.\n\nSource commit `0107fd692c4a`. Encrypted RAUC bundle: only enrolled devices can install it.\n\n```\nrauc install https://github.com/jchhk/zbook-os-updates/releases/download/0.5.46/zbook-os-0.5.46.raucb\n```\n\nsha256 `414fdafb3adfb9ac7d4aa02e807ef5b0fd4d56e8cfe2baebb1aa264388ee9670`\n"
-    },
-    {
-      "version": "0.5.45",
-      "tag": "0.5.45",
-      "url": "https://github.com/jchhk/zbook-os-updates/releases/download/0.5.45/zbook-os-0.5.45.raucb",
-      "asset": "zbook-os-0.5.45.raucb",
-      "size": 1395326318,
-      "sha256": "4bc7bad185d418bc3bf5ad916d7b2ae002ffcce4383362693ea35fe8b3949af7",
-      "date": "2026-12-04T09:25:53Z",
-      "min_version": null,
-      "notes": "ZBook OS 0.5.45, channel `testing`: built and tested by CI (build, bundle checks, QEMU tests), not yet confirmed on a laptop.\n\nSource commit `596b5cb7f19c`. Encrypted RAUC bundle: only enrolled devices can install it.\n\n```\nrauc install https://github.com/jchhk/zbook-os-updates/releases/download/0.5.45/zbook-os-0.5.45.raucb\n```\n\nsha256 `4bc7bad185d418bc3bf5ad916d7b2ae002ffcce4383362693ea35fe8b3949af7`\n"
     }
   ]
 }
